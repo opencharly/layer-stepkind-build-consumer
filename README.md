@@ -45,7 +45,7 @@ its token inside the deployed container.
 - `charly.yml` — the `stepkind-build-consumer:` candy entity (the nested `candy:`
   composition, the build-context `examplestepkind` run step, and the runtime
   `file:` `check:` probe). It carries **no `skill:` entity**.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
